@@ -1,0 +1,6 @@
+provider_installation {
+  filesystem_mirror {
+    path = "D:/terraform_plugins"  # Путь к папке с файлом plugin (используй / вместо \)
+    include = ["registry.terraform.io/*/*"] # Указывает, для каких провайдеров использовать локальное зеркало
+  }
+}
